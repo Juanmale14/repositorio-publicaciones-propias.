@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel de Publicaciones Digitales</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&amp;display=swap" rel="stylesheet">
+    <style>
+        body {
+            background-color: #f4f7f9;
+            font-family: 'Inter', sans-serif;
+            padding: 50px 0;
+        }
+        .header-section {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        .header-section h1 {
+            font-weight: 800;
+            color: #1a1a1a;
+            letter-spacing: -1px;
+        }
+        .header-section p {
+            color: #6c757d;
+            font-size: 1.1rem;
+        }
+        /* Estilo de las Tarjetas */
+        .card-publication {
+            border: none;
+            border-radius: 20px;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            height: 100%;
+            background: #ffffff;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+        }
+        .card-publication:hover {
+            transform: translateY(-12px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+        }
+        .card-body {
+            padding: 2rem;
+            display: flex;
+            flex-direction: column;
+        }
+        /* Etiquetas de categoría */
+        .badge-category {
+            background-color: #f0f4ff;
+            color: #3b82f6;
+            font-weight: 700;
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            padding: 6px 14px;
+            border-radius: 50px;
+            margin-bottom: 20px;
+            display: inline-block;
+            width: fit-content;
+        }
+        .card-title {
+            font-weight: 700;
+            font-size: 1.25rem;
+            color: #1a1a1a;
+            margin-bottom: 15px;
+            line-height: 1.4;
+        }
+        .card-text {
+            color: #4b5563;
+            font-size: 0.95rem;
+            flex-grow: 1;
+            margin-bottom: 20px;
+        }
+        /* Pie de tarjeta */
+        .card-footer-custom {
+            margin-top: auto;
+            border-top: 1px solid #f1f5f9;
+            padding-top: 20px;
+        }
+        .date-info {
+            font-size: 0.85rem;
+            color: #94a3b8;
+            margin-bottom: 15px;
+            display: block;
+        }
+        .btn-read {
+            background-color: #1a1a1a;
+            color: #fff;
+            border: none;
+            border-radius: 12px;
+            padding: 12px;
+            font-weight: 600;
+            transition: 0.3s;
+            text-decoration: none;
+            display: block;
+            text-align: center;
+        }
+        .btn-read:hover {
+            background-color: #3b82f6;
+            color: #fff;
+        }
+    </style>
+<style type="text/css">
+.grande { font-size: 60px; }
+</style>
+<script>
+// Escribir aqui el código Javascript
+</script>
+</head>
+<body>
+
+<div class="container">
+    <div class="header-section">
+        <h1>Mis Publicaciones</h1>
+        <p>Explora mis artículos sobre innovación educativa, IA y evaluación.</p>
+    </div>
+
+    <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+            <div class="card card-publication">
+                <div class="card-body">
+                    <span class="badge-category">IA y Aprendizaje</span>
+                    <h5 class="card-title">IA y evaluación. Cómo la IA es una aliada para «aprender a aprender»</h5>
+                    <p class="card-text">Publicado en Revista Entera2.0, Asociación Espiral, número 11.</p>
+                    <div class="card-footer-custom">
+                        <span class="date-info">Año 2025</span>
+                        <a href="https://ciberespiral.org/es/entera2-0-num-11/" target="_blank" class="btn-read">Leer artículo</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+            <div class="card card-publication">
+                <div class="card-body">
+                    <span class="badge-category">Docencia</span>
+                    <h5 class="card-title">Profesores excelentes</h5>
+                    <p class="card-text">Revista Cuadernos de Pedagogía, nº 562.</p>
+                    <div class="card-footer-custom">
+                        <span class="date-info">Marzo de 2025</span>
+                        <a href="https://dialnet.unirioja.es/servlet/articulo?codigo=10050932" target="_blank" class="btn-read">Leer artículo</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+            <div class="card card-publication">
+                <div class="card-body">
+                    <span class="badge-category">Secundaria</span>
+                    <h5 class="card-title">Las rúbricas de evaluación y la IA en Secundaria</h5>
+                    <p class="card-text">Revista GRAÓ 12-18, nº 2.</p>
+                    <div class="card-footer-custom">
+                        <span class="date-info">Septiembre de 2024</span>
+                        <a href="https://www.grao.com/revistas/las-rubricas-de-evaluacion-y-la-ia-en-secundaria-91385" target="_blank" class="btn-read">Leer artículo</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+            <div class="card card-publication">
+                <div class="card-body">
+                    <span class="badge-category">Metodologías</span>
+                    <h5 class="card-title">Los proyectos interdisciplinares: una oportunidad para el trabajo por competencias</h5>
+                    <p class="card-text">Revista del CEP de Cádiz.</p>
+                    <div class="card-footer-custom">
+                        <span class="date-info">27 de mayo de 2024</span>
+                        <a href="https://www.revistacepcadiz.com/los-proyectos-interdisciplinares-una-oportunidad-para-el-trabajo-por-competencias/" target="_blank" class="btn-read">Leer artículo</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+            <div class="card card-publication">
+                <div class="card-body">
+                    <span class="badge-category">Comunicación</span>
+                    <h5 class="card-title">¡Tenemos que hablar! El trabajo de la lengua oral en Secundaria</h5>
+                    <p class="card-text">Revista Andalucía Educativa.</p>
+                    <div class="card-footer-custom">
+                        <span class="date-info">28 de julio de 2021</span>
+                        <a href="https://www.juntadeandalucia.es/educacion/portals/web/revista-andalucia-educativa/contenidos/-/contenidos/detalle/tenemos-que-hablar" target="_blank" class="btn-read">Leer artículo</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+            <div class="card card-publication">
+                <div class="card-body">
+                    <span class="badge-category">Historia y Aula</span>
+                    <h5 class="card-title">Taller de muertos vigentes o cómo trabajar las biografías históricas</h5>
+                    <p class="card-text">Revista Educación 3.0.</p>
+                    <div class="card-footer-custom">
+                        <span class="date-info">21 de agosto de 2019</span>
+                        <a href="https://www.educaciontrespuntocero.com/experiencias/como-trabajar-biografia-historicas/" target="_blank" class="btn-read">Leer artículo</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+            <div class="card card-publication">
+                <div class="card-body">
+                    <span class="badge-category">Competencias</span>
+                    <h5 class="card-title">El camino más corto para evaluar por competencias es… ISéneca</h5>
+                    <p class="card-text">Blog EvaluAcción, Agencia Andaluza de Evaluación Educativa.</p>
+                    <div class="card-footer-custom">
+                        <span class="date-info">22 de noviembre de 2018</span>
+                        <a href="http://evaluaccion.es/2018/11/22/el-camino-mas-corto-para-evaluar-por-competencias-es-iseneca/" target="_blank" class="btn-read">Leer artículo</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+            <div class="card card-publication">
+                <div class="card-body">
+                    <span class="badge-category">Lengua</span>
+                    <h5 class="card-title">Sin errores ortográficos… ¡Por fin!</h5>
+                    <p class="card-text">Revista Cuadernos de Pedagogía, nº 478.</p>
+                    <div class="card-footer-custom">
+                        <span class="date-info">Mayo de 2017</span>
+                        <a href="https://www.cuadernosdepedagogia.com/Content/Documento.aspx?params=H4sIAAAAAAAEAMtMSbF1CTEAAiMTMwszS7Wy1KLizPw8WyMDQ3MDU0MDkEBmWqVLfnJIZUGqbVpiTnEqAAWbkXI1AAAAWKE" target="_blank" class="btn-read">Leer artículo</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+</body></html>
